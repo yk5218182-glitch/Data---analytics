@@ -1,2 +1,3 @@
-# Data---analytics
-First project in data anlaytics
+# Data - analytics
+This is my first Git repository
+Author - Yusuf khan
